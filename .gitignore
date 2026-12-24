@@ -1,0 +1,64 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+
+# ffmpeg
+nextlib/ffmpeg/build
+nextlib/ffmpeg/output
+nextlib/ffmpeg/sources
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+vendor/
+.bundle/
+.kotlin
+.junie
+docs/*
+!docs/agents/
+.superpowers
+.koda
+
+# Proprietary Qualcomm QAIRT / QNN SDK headers & runtime libraries (staged locally via npu-tools/setup_qnn_sdk.*)
+feature/player/src/main/cpp/include/QNN/
+feature/player/src/main/jniLibs/arm64-v8a/*.so
+
+# Compiled per-SoC Hexagon HTP NPU context binaries (built via npu-tools/build_npu_models.py or fetched from Releases)
+feature/player/src/main/assets/npu_models/*.bin
+
+# Local NPU model compilation scratch & downloaded checkpoints
+npu-tools/work/
+__pycache__/
+*.py[cod]
